@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
-Canali pubblicati: 739
+Canali pubblicati: 729
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 402
-Link da verificare nel player: 337
+Link che rispondono al test: 401
+Link da verificare nel player: 328
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -50,9 +50,9 @@ Gold TV Sat
 Sportitalia SOLOCALCIO
 BIKE
 Rai 4K
+4 You Tv
 Abc Tv
 AB Channel
-Alpauno
 Antenna 3 Massa
 Antenna 3 Veneto Nord Est
 Antenna Sud
@@ -77,7 +77,6 @@ Di.Tv 92
 Digital Tv7 Benevento
 Donna Shopping Tv
 Easy Tv Canale 190
-Entella Tv
 EQUtv
 Equos Tv
 è Tv Marche
@@ -101,6 +100,7 @@ L'Altro Corriere Tv
 La Nuova Tv
 La tr3 Marsala
 Lazio Tv
+Lira Tv
 Love in Venice
 Lucania Tv
 Matrix Tv
@@ -121,11 +121,11 @@ Paradise Tv
 Parole di Vita
 Partenope Tv
 Pop Tv
-Prima Tv Sicilia
 Primantenna Torino
 Primocanale
 Promovideo Tv
 Radio Immagine Tv
+Radio Italia Cina Tv
 Radio Radiosa Tv
 Radio Roma
 Radio Roma Television
@@ -215,6 +215,7 @@ Tuscia Sabina 2000Tv
 Tv 12
 Tv Campi Flegrei
 Tv Luna Napoli
+Tv Prato
 Tv Uno
 Tv Yes
 Tva Vicenza
@@ -232,7 +233,6 @@ Video Star Tv Sicilia
 Video Touring Tv
 Videolina
 Videotelecarnia
-Vintage Radio Tv
 Vuemme Tv
 Webcom Tv
 Yvii Tv
@@ -269,21 +269,16 @@ Iris [Geo-blocked]
 Iris HD (1080p)
 Italia 1 [Geo-blocked]
 Italia 7 (576p)
-La5 [Geo-blocked]
 LA7d (720p)
 Lazio TV (576p)
+Lira TV (1080p)
 Love The Planet IT (1080p) [Geo-blocked]
 MediterraniaTV (1080p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Nickelodeon (Italy)
 NTN (Italy) (720p)
 Otto Channel (480p)
-Paci Contemporary Channel (720p)
 Paradise TV [Geo-blocked]
 Passione Lotto (300p)
-Pluto TV Film Ancora Piu Romantici
-Pluto TV Notti di Sangue
-Pluto TV Notti di Terrore
-Prima TV (Italy) (720p)
 PrimAntenna TV (720p)
 Promovideo TV (486p)
 Radio Iglesias (576p) [Geo-blocked]
@@ -296,11 +291,6 @@ Rai News 24 (720p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Rai Premium
 Rai Scuola (576p) [Geo-blocked]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Rai Yoyo
-Rakuten TV Action Movies Italy (1080p)
-Rakuten TV Comedy Movies Italy (1080p)
-Rakuten TV Drama Movies Italy (1080p)
-Rakuten TV Family Movies Italy (1080p)
-Rakuten TV Top Movies Italy (1080p)
 Retemia (720p) [Not 24/7]
 Reteveneta (480p)
 Rossini TV (720p)
@@ -340,6 +330,7 @@ Trentino TV (720p) [Not 24/7]
 TSN TeleSondrio News (480p) [Not 24/7]
 TV7 Benevento (288p) [Not 24/7]
 TV7 Triveneta (562p)
+TV Prato (1080p)
 TV Sei (576p) [Not 24/7]
 TVL (720p) [Not 24/7]
 TVRS (576p) [Not 24/7]
