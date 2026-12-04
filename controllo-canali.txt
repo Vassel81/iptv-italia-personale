@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
 Canali pubblicati: 729
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 401
-Link da verificare nel player: 328
+Link che rispondono al test: 406
+Link da verificare nel player: 323
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -50,7 +50,6 @@ Gold TV Sat
 Sportitalia SOLOCALCIO
 BIKE
 Rai 4K
-4 You Tv
 Abc Tv
 AB Channel
 Antenna 3 Massa
@@ -100,7 +99,6 @@ L'Altro Corriere Tv
 La Nuova Tv
 La tr3 Marsala
 Lazio Tv
-Lira Tv
 Love in Venice
 Lucania Tv
 Matrix Tv
@@ -215,7 +213,6 @@ Tuscia Sabina 2000Tv
 Tv 12
 Tv Campi Flegrei
 Tv Luna Napoli
-Tv Prato
 Tv Uno
 Tv Yes
 Tva Vicenza
@@ -271,11 +268,11 @@ Italia 1 [Geo-blocked]
 Italia 7 (576p)
 LA7d (720p)
 Lazio TV (576p)
-Lira TV (1080p)
 Love The Planet IT (1080p) [Geo-blocked]
 MediterraniaTV (1080p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Nickelodeon (Italy)
 NTN (Italy) (720p)
+Odeon 24 (576p)
 Otto Channel (480p)
 Paradise TV [Geo-blocked]
 Passione Lotto (300p)
@@ -301,7 +298,6 @@ like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Due
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Family
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Suspense
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Uno
-Sky Sport F1 (Italy)
 Sportitalia 24 (720p) [Geo-blocked]
 Sportitalia (1080p)
 Sportitalia Motori (720p) [Geo-blocked]
@@ -330,7 +326,6 @@ Trentino TV (720p) [Not 24/7]
 TSN TeleSondrio News (480p) [Not 24/7]
 TV7 Benevento (288p) [Not 24/7]
 TV7 Triveneta (562p)
-TV Prato (1080p)
 TV Sei (576p) [Not 24/7]
 TVL (720p) [Not 24/7]
 TVRS (576p) [Not 24/7]
