@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
 Canali pubblicati: 730
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 407
-Link da verificare nel player: 323
+Link che rispondono al test: 405
+Link da verificare nel player: 325
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -107,6 +107,7 @@ Motori Tv
 NTI Canale 271
 News24 City
 Nuova TV Nazionale
+Nuova Tv 2
 Odeon 24
 Ofanto Tv
 Ora Tv
@@ -119,6 +120,7 @@ Pop Tv
 Primantenna Torino
 Primocanale
 Promovideo Tv
+Quarto Canale Flegreo
 Radio Immagine Tv
 Radio Italia Cina Tv
 Radio Radiosa Tv
@@ -203,7 +205,6 @@ Teleromagna 24
 Telesud Trapani
 Telesveva
 Teleuniverso
-Televallo Trapani
 TG Norba 24
 Tremedia Tv
 Trentino Tv
@@ -277,6 +278,7 @@ Paradise TV [Geo-blocked]
 Passione Lotto (300p)
 PrimAntenna TV (720p)
 Promovideo TV (486p)
+Quarto Canale Flegreo (720p)
 Radio Iglesias (576p) [Geo-blocked]
 Radio Iglesias Sardegna (576p) [Geo-blocked]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Radio Monte Carlo TV
