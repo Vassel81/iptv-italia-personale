@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
-Canali pubblicati: 730
+Canali pubblicati: 350
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 405
-Link da verificare nel player: 325
+Link che rispondono al test: 254
+Link da verificare nel player: 96
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -12,232 +12,6 @@ Sostituzioni:
 Nessuna
 
 Da verificare in APTV:
-Rai 1
-Rai 2
-Rai 3
-Rete 4
-Canale 5
-Italia 1
-TV8
-Italia 2
-20 Mediaset
-Rai 4
-Iris
-Rai 5
-Rai Movie
-Rai Premium
-Cielo TV
-27 Twentyseven
-La 5
-Cine34
-Focus
-Top Crime
-BOING
-Rai Gulp
-Rai YoYo
-Cartoonito
-Rai News 24
-Sky TG24
-TGCOM 24
-Rai Storia
-Mediaset Extra
-Rai Sport
-Sportitalia Plus
-SuperTennis
-Rai Radio 2 Visual Radio
-Radio TV Serie A con RDS
-Gold TV Sat
-Sportitalia SOLOCALCIO
-BIKE
-Rai 4K
-Abc Tv
-AB Channel
-Antenna 3 Massa
-Antenna 3 Veneto Nord Est
-Antenna Sud
-Antenna Sud Extra
-Arte Network Orler
-Azzurra Tv Vco
-Basilicata 1 Tv
-Bergamo Tv
-ByoBlu
-Calabria Uno Tv
-Calabria tv
-Canale 10
-Canale 21
-Canale 21 Extra
-Canale 7
-Canale 74 Sicilia
-Castrovillari Tv
-Cremona 1
-Cusano News 7
-Delta Tv
-Di.Tv 92
-Donna Shopping Tv
-Easy Tv Canale 190
-EQUtv
-Equos Tv
-è Tv Marche
-è Tv Rete7
-è Tv Umbria
-Extra Tv
-FM Tv Marche
-Fano Tv
-Fascino Tv
-GRP Televisione
-GarganoTv
-Giovanni Paolo Tv
-Gold Tv
-GO-TV Channel
-GS Channel
-Idea Plus
-Italia 7
-Italia 8 Prestige
-Italia Channel
-L'Altro Corriere Tv
-La Nuova Tv
-La tr3 Marsala
-Lazio Tv
-Love in Venice
-Lucania Tv
-Matrix Tv
-Mediterranea Tv
-Medjugorje Tv Puglia
-Motori Tv
-NTI Canale 271
-News24 City
-Nuova TV Nazionale
-Nuova Tv 2
-Odeon 24
-Ofanto Tv
-Ora Tv
-Orler Tv
-Otto Channel
-Paradise Tv
-Parole di Vita
-Partenope Tv
-Pop Tv
-Primantenna Torino
-Primocanale
-Promovideo Tv
-Quarto Canale Flegreo
-Radio Immagine Tv
-Radio Italia Cina Tv
-Radio Radiosa Tv
-Radio Roma
-Radio Roma Television
-Ran Friul
-RDE Tv
-Reggio Tv
-Rei Tv
-Rete 8 Vga
-Rete Veneta
-Roma Tv 82
-Rossini Tv
-RTC Quarta Rete
-RTC Telecalabria
-RTI Calabria
-RTL 102.5 + Plus
-RTR99 Tv
-SL 48 Tv
-ST Europe Channel
-Sardegna 1
-Set Tv Cilento
-Sesta Rete
-Sicilia Tv
-Stiletv
-Supertv
-T9
-TRC Santeramo
-TVL (TV Libera Pistoia)
-Tci
-Teatro Tv
-Tele A
-Tele Arena
-Tele Bari
-Tele Belluno
-Tele Chiara
-Tele Cupole
-Tele Estense
-Tele Ischia
-Tele Liberta' HD
-Tele Molise
-Tele Nostra
-Tele Occidente
-Tele Oltre
-Tele Pace 1
-Tele Pace 2
-Tele Pace 3
-Tele Pace 4
-Tele Pace News
-Tele Pace Roma
-Tele Pace Verona
-Tele Pavia
-Tele Pegaso
-Tele Pordenone
-Tele Quattro Trieste
-Tele Radio Ercolano
-Tele Radio Orte
-Tele Radio Sciacca
-Tele Sirio
-Tele Spazio Messina
-Tele Sud Puglia
-Tele Tutto
-Tele Tutto 2
-Tele Tutto 24
-Tele Venezia
-Tele Video Agrigento (T.V.A.)
-TeleAmbiente
-Telecampione
-Telecittà Padova
-TeleCostaSmeralda
-Teleiblea
-Teleitalia 41
-Telejato
-Teleleonessa
-TeleRegione
-TeleRegione Color
-TeleRegione Live
-TeleRent 7Gold
-Telereporter
-Teleromagna
-Teleromagna 24
-Telesud Trapani
-Telesveva
-Teleuniverso
-TG Norba 24
-Tremedia Tv
-Trentino Tv
-Tuscia Sabina 2000Tv
-Tv 12
-Tv Campi Flegrei
-Tv Luna Napoli
-Tv Uno
-Tv Yes
-Tva Vicenza
-Tvm Palermo
-Tvr Xenon
-Tvrs Tv
-Umbria+ TRT
-Umbria Tv
-Uno Tv
-Uno4 Tv
-Vera Tv
-VB33
-Video Nola
-Video Star Tv Sicilia
-Video Touring Tv
-Videolina
-Videotelecarnia
-Vuemme Tv
-Webcom Tv
-Yvii Tv
-Zerouno Tv Music
-Radio Colonna Tv
-Euronews Italiano
-TRM h24
-Teleroma 56
-TeleRadioStereo
 20 [Geo-blocked]
 Adnkronos (720p)
 Alma TV (576p)
@@ -251,6 +25,7 @@ Canale Dieci (540p) [Not 24/7]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Animation;Kids",Cartoon Network (Italy)
 Cine34 [Geo-blocked]
 Cine34 HD (1080p)
+Comedy Central (Italy) (720p)
 DeA Kids
 Donna TV (480p)
 eTv Marche (720p)
@@ -265,20 +40,18 @@ Iris HD (1080p)
 Italia 1 [Geo-blocked]
 Italia 7 (576p)
 LA7d (720p)
-La Nuova TV (1080p)
 Lazio Style Channel HD (720p)
 Lazio TV (576p)
 Love The Planet IT (1080p) [Geo-blocked]
 MediterraniaTV (1080p)
+Nick Jr. (Italy) (720p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Nickelodeon (Italy)
 NTN (Italy) (720p)
-Odeon 24 (576p)
 Otto Channel (480p)
 Paradise TV [Geo-blocked]
 Passione Lotto (300p)
 PrimAntenna TV (720p)
 Promovideo TV (486p)
-Quarto Canale Flegreo (720p)
 Radio Iglesias (576p) [Geo-blocked]
 Radio Iglesias Sardegna (576p) [Geo-blocked]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Radio Monte Carlo TV
@@ -287,7 +60,6 @@ Rai Gulp (1080p)
 Rai News 24 (720p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Rai Premium
 Rai Scuola (576p) [Geo-blocked]
-like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Rai Yoyo
 Retemia (720p) [Not 24/7]
 Reteveneta (480p)
 Rossini TV (720p)
@@ -328,7 +100,6 @@ Trentino TV (720p) [Not 24/7]
 TSN TeleSondrio News (480p) [Not 24/7]
 TV7 Triveneta (562p)
 TV Sei (576p) [Not 24/7]
-TV Yes Italia (720p)
 TVL (720p) [Not 24/7]
 TVRS (576p) [Not 24/7]
 Twentyseven HD (1080p) [Geo-blocked]
@@ -339,4 +110,4 @@ Visual Radio (576p) [Not 24/7]
 Wedding TV
 
 Errori delle fonti:
-Nessuno
+https://forgejo.it/peppenamir/iptv_italia/raw/branch/main/lista.m3u: The read operation timed out
