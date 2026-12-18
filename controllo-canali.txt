@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
 Canali pubblicati: 738
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 394
-Link da verificare nel player: 344
+Link che rispondono al test: 404
+Link da verificare nel player: 334
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -50,7 +50,6 @@ Gold TV Sat
 Sportitalia SOLOCALCIO
 BIKE
 Rai 4K
-111 Tv
 Abc Tv
 AB Channel
 Antenna 3 Massa
@@ -101,7 +100,6 @@ L'Altro Corriere Tv
 La Nuova Tv
 La tr3 Marsala
 Lazio Tv
-Lombardia Tv
 Love in Venice
 Lucania Tv
 Matrix Tv
@@ -112,7 +110,6 @@ Motori Tv
 NTI Canale 271
 News24 City
 Nuova TV Nazionale
-Nuova Tv 2
 Odeon 24
 Ofanto Tv
 Ora Tv
@@ -136,8 +133,6 @@ RDE Tv
 Reggio Tv
 Rei Tv
 Rete 8 Vga
-Rete Mia
-Rete Oro Tv
 Rete Veneta
 Roma Tv 82
 Rossini Tv
@@ -153,16 +148,13 @@ Set Tv Cilento
 Sesta Rete
 Sicilia Tv
 Stiletv
-Super Six
 Supertv
 T9
 TRC Santeramo
-TRL Tele Radio Leo
 TVL (TV Libera Pistoia)
 Tci
 Teatro Tv
 Tele A
-Tele Acras
 Tele Arena
 Tele Bari
 Tele Belluno
@@ -250,8 +242,7 @@ Euronews Italiano
 TRM h24
 Teleroma 56
 TeleRadioStereo
-20 [Geo-blocked]
-111 TV (720p)
+20 (1080p) [Geo-blocked]
 Adnkronos (720p)
 Alma TV (576p)
 Antenna Sud (720p)
@@ -266,6 +257,7 @@ like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Animation;Kids",Cartoon
 Cine34 [Geo-blocked]
 Cine34 HD (1080p)
 DeA Kids
+DellaTV (720p)
 Donna TV (480p)
 Entella TV (720p) [Not 24/7]
 EQUtv (576p)
@@ -285,7 +277,6 @@ La5 (1080p) [Geo-blocked]
 LA7d (720p)
 Lazio Style Channel HD (720p)
 Lazio TV (576p)
-Lombardia TV (720p)
 Love The Planet IT (1080p) [Geo-blocked]
 MediterraniaTV (1080p)
 Minformo TV (720p)
@@ -306,7 +297,6 @@ Rai Gulp (1080p)
 Rai News 24 (720p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Rai Premium
 Rai Scuola (576p) [Geo-blocked]
-Rete Oro (720p) [Not 24/7]
 Retemia (720p) [Not 24/7]
 Reteveneta (480p)
 Rossini TV (720p)
@@ -323,15 +313,15 @@ Sportitalia (1080p)
 Sportitalia Motori (720p) [Geo-blocked]
 Sportitalia Solocalcio (1080p)
 Super J TV Teramo (720p)
-Super Six (720p)
 Super TV Oristano (720p) [Not 24/7]
-like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Sports",SuperTennis
+SuperTennis (1080p)
 T9 (288p)
 Teatro TV (720p)
 Tele Pegaso Catania (404p) [Not 24/7]
 Tele Quattro (720p)
 Tele Radio Sciacca (240p) [Not 24/7]
 Teleacras (576p)
+Telecyan (720p)
 Telegranda (720p) [Not 24/7]
 Telejato (720p)
 Teleliberta (486p) [Not 24/7]
@@ -343,7 +333,7 @@ Telestense (720p)
 Telesud Trapani (720p) [Not 24/7]
 Televallo (576p)
 TeleVenezia (576p)
-Top Crime [Geo-blocked]
+Top Crime (1080p) [Geo-blocked]
 Trentino TV (720p) [Not 24/7]
 TSN TeleSondrio News (480p) [Not 24/7]
 TV7 Triveneta (562p)
