@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
-Canali pubblicati: 760
+Canali pubblicati: 761
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 430
-Link da verificare nel player: 330
+Link che rispondono al test: 400
+Link da verificare nel player: 361
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -56,7 +56,6 @@ Antenna 3 Massa
 Antenna 3 Veneto Nord Est
 Antenna Sud
 Antenna Sud Extra
-Aristanis SuperTv
 Arte Network Orler
 Azzurra Tv Vco
 Basilicata 1 Tv
@@ -75,7 +74,6 @@ Cusano News 7
 Delta Tv
 Di.Tv 92
 Donna Shopping Tv
-E'live Brescia Tv
 Easy Tv Canale 190
 Entella Tv
 EQUtv
@@ -112,8 +110,8 @@ Motori Tv
 NTI Canale 271
 News24 City
 Nuova TV Nazionale
-Nuova Tv 1
 Nuova Tv 2
+Nuvola Tv
 Odeon 24
 Ofanto Tv
 Ora Tv
@@ -150,6 +148,7 @@ ST Europe Channel
 Sardegna 1
 Set Tv Cilento
 Sesta Rete
+Sicilia 24 Tv
 Sicilia Tv
 Stiletv
 Supertv
@@ -235,6 +234,7 @@ Video Star Tv Sicilia
 Video Touring Tv
 Videolina
 Videotelecarnia
+Vintage Radio Tv
 Vuemme Tv
 Webcom Tv
 WLTV
@@ -254,6 +254,7 @@ Antenna Sud Extra (720p)
 Antenna Tre (480p) [Geo-blocked]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Boing Plus
 BTL TV (Netherlands) (1080p)
+Canale 5 (1080p)
 Canale Dieci (540p) [Not 24/7]
 Canale Italia (720p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Animation;Kids",Cartoon Network (Italy)
@@ -261,7 +262,6 @@ Cine34 [Geo-blocked]
 Cine34 HD (1080p)
 DeA Kids
 Donna TV (480p)
-Elive TV Brescia (720p) [Not 24/7]
 Entella TV (720p) [Not 24/7]
 EQUtv (576p)
 Etna Espresso Channel (720p)
@@ -274,40 +274,71 @@ Gold TV (576p)
 Gold TV Sat (576p)
 Iris [Geo-blocked]
 Iris HD (1080p)
+Italia 1 (1080p)
+Italia 2 (1080p)
 Italia 7 (576p)
+K2 (Italy) (1080p)
 La5 (1080p) [Geo-blocked]
 LA7d (720p)
+Lazio Style Channel HD (720p)
 Lazio TV (576p)
 Love The Planet IT (1080p) [Geo-blocked]
 MediterraniaTV (1080p)
 Minformo TV (720p)
 MTV (Italy)
+Nickelodeon (Italy) (720p)
 NTN (Italy) (720p)
+Odeon 24 (576p)
 Otto Channel (480p)
 Paradise TV [Geo-blocked]
 Passione Lotto (300p)
 Prima TV (Italy) (720p)
 PrimAntenna TV (720p)
 Promovideo TV (486p)
+R101 TV (1080p)
 Radio Iglesias (576p) [Geo-blocked]
 Radio Iglesias Sardegna (576p) [Geo-blocked]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Radio Monte Carlo TV
 Rai 4 (576p)
+Rai 5 (1080p)
 Rai Gulp (1080p)
+Rai Movie (1080p)
+Rai News 24 (1080p)
+Rai Premium (1080p)
 Rai Scuola (576p) [Geo-blocked]
+Rai Sport (1080p)
+Rai Yoyo (1080p)
 Retemia (720p) [Not 24/7]
 Reteveneta (480p)
 Rossini TV (720p)
 RTC Telecalabria (720p) [Not 24/7]
+Sky Arte (1080p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Action
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Collection
+Sky Cinema Comedy (1080p)
+Sky Cinema Drama (1080p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Due
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Family
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Suspense
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Uno
+Sky Crime (1080p)
+Sky Documentaries (1080p)
+Sky Investigation (1080p) [Not 24/7]
+Sky Primafila 1 (1080p)
+Sky Primafila 2 (1080p)
+Sky Primafila 4 (1080p)
+Sky Primafila 5 (1080p)
+Sky Primafila 10 (1080p)
+Sky Primafila 16 (1080p)
+Sky Primafila 18 (1080p)
+Sky Serie (1080p) [Not 24/7]
+Sky Sport Max (1080p)
+Sky Sport Moto GP (1080p)
+Sky Sport Tennis (Italy) (1080p)
+Sky Sport Uno (1080p)
 Sportitalia 24 (720p) [Geo-blocked]
+Sportitalia (1080p)
 Sportitalia Motori (720p) [Geo-blocked]
-Sportitalia Solocalcio (1080p)
 Super J TV Teramo (720p)
 Super TV Oristano (720p) [Not 24/7]
 SuperTennis (1080p)
