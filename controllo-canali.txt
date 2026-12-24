@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
 Canali pubblicati: 760
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 434
-Link da verificare nel player: 326
+Link che rispondono al test: 435
+Link da verificare nel player: 325
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -256,8 +256,6 @@ like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Animation;Kids",Cartoon
 Cine34 [Geo-blocked]
 Cine34 HD (1080p)
 DeA Kids
-DellaTV (720p)
-Discovery Channel (Italy) HD (720p)
 Donna TV (480p)
 Entella TV (720p) [Not 24/7]
 EQUtv (576p)
@@ -274,6 +272,7 @@ Iris HD (1080p)
 Italia 7 (576p)
 La5 (1080p) [Geo-blocked]
 LA7d (720p)
+Lazio Style Channel HD (720p)
 Lazio TV (576p)
 Love The Planet IT (1080p) [Geo-blocked]
 MediterraniaTV (1080p)
