@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
-Canali pubblicati: 761
+Canali pubblicati: 738
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 434
-Link da verificare nel player: 327
+Link che rispondono al test: 406
+Link da verificare nel player: 332
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -110,7 +110,6 @@ Motori Tv
 NTI Canale 271
 News24 City
 Nuova TV Nazionale
-Nuova Tv 2
 Odeon 24
 Ofanto Tv
 Ora Tv
@@ -252,6 +251,7 @@ Antenna Sud Extra (720p)
 Antenna Tre (480p) [Geo-blocked]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Boing Plus
 BTL TV (Netherlands) (1080p)
+Canale 5 [Geo-blocked]
 Canale Dieci (540p) [Not 24/7]
 Canale Italia (720p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Animation;Kids",Cartoon Network (Italy)
@@ -271,6 +271,7 @@ Gold TV (576p)
 Gold TV Sat (576p)
 Iris [Geo-blocked]
 Iris HD (1080p)
+Italia 1 [Geo-blocked]
 Italia 7 (576p)
 La5 (1080p) [Geo-blocked]
 LA7d (720p)
@@ -280,6 +281,7 @@ Love The Planet IT (1080p) [Geo-blocked]
 MediterraniaTV (1080p)
 Minformo TV (720p)
 MTV (Italy)
+like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Kids",Nickelodeon (Italy)
 NTN (Italy) (720p)
 Odeon 24 (576p)
 Otto Channel (480p)
@@ -293,6 +295,8 @@ Radio Iglesias Sardegna (576p) [Geo-blocked]
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Undefined",Radio Monte Carlo TV
 Rai 4 (576p)
 Rai Gulp (1080p)
+Rai News 24 (720p)
+like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Entertainment",Rai Premium
 Rai Scuola (576p) [Geo-blocked]
 Retemia (720p) [Not 24/7]
 Reteveneta (480p)
@@ -307,6 +311,7 @@ like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Uno
 Sportitalia 24 (720p) [Geo-blocked]
 Sportitalia (1080p)
 Sportitalia Motori (720p) [Geo-blocked]
+Sportitalia Solocalcio (1080p)
 Super J TV Teramo (720p)
 Super TV Oristano (720p) [Not 24/7]
 SuperTennis (1080p)
