@@ -1,8 +1,8 @@
 Controllo indicativo dei collegamenti M3U
-Canali pubblicati: 739
+Canali pubblicati: 740
 Flussi sportivi alternativi aggiunti: 0
-Link che rispondono al test: 378
-Link da verificare nel player: 361
+Link che rispondono al test: 382
+Link da verificare nel player: 358
 Link sostituiti con alternativa raggiungibile: 0
 
 Nota: un link che risponde non garantisce la riproduzione; un link
@@ -73,7 +73,6 @@ Cremona 1
 Cusano News 7
 Delta Tv
 Di.Tv 92
-Digital Tv7 Benevento
 Donna Shopping Tv
 Easy Tv Canale 190
 Entella Tv
@@ -90,7 +89,6 @@ Fascino Tv
 GRP Televisione
 GarganoTv
 Giovanni Paolo Tv
-Globus Television
 Gold Tv
 GO-TV Channel
 GS Channel
@@ -113,6 +111,7 @@ NTI Canale 271
 News24 City
 Nuova TV Nazionale
 Nuova Tv 2
+Nuvola Tv
 Odeon 24
 Ofanto Tv
 Ora Tv
@@ -246,6 +245,7 @@ Euronews Italiano
 TRM h24
 Teleroma 56
 TeleRadioStereo
+16 Anni e Incinta
 20 (1080p) [Geo-blocked]
 Adnkronos (720p)
 Alma TV (576p)
@@ -275,13 +275,14 @@ Geordie Shore (Germany)
 Giovanni Paolo TV (1080p)
 Gold TV (576p)
 Gold TV Sat (576p)
-Il Banco dei Pugni
+Il Testimone
 Iris [Geo-blocked]
 Iris HD (1080p)
 Italia 1 [Geo-blocked]
 Italia 7 (576p)
 La5 (1080p) [Geo-blocked]
 LA7d (720p)
+Lazio Style Channel HD (720p)
 Lazio TV (576p)
 Le sorelle McLeod
 Love The Planet IT (1080p) [Geo-blocked]
@@ -293,26 +294,22 @@ NTN (Italy) (720p)
 Otto Channel (480p)
 Paradise TV [Geo-blocked]
 Passione Lotto (300p)
-Pluto TV Alberto Sordi
 Pluto TV Christmas tutto l'anno
+Pluto TV Cinema Italiano
 Pluto TV Cucina
 Pluto TV Documentari
-Pluto TV Film (Germany)
+Pluto TV Film Commedia
 Pluto TV Film Romantici
 Pluto TV Film Storici
 Pluto TV Film Thriller
 Pluto TV Legami Letali
 Pluto TV Natura
 Pluto TV Notti di Passione
-Pluto TV Scherzi e risate
-Pluto TV Serie Crime
+Pluto TV Real Life
 Pluto TV Serie Sci-Fi
 Pluto TV Shore
 Pluto TV Sport (Germany)
 Pluto TV Storia
-Pluto TV Teen IT (720p)
-Pluto TV Toto
-Pluto TV Western IT
 Prima TV (Italy) (720p)
 PrimAntenna TV (720p)
 Promovideo TV (486p)
@@ -337,13 +334,15 @@ like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Movies",Sky Cinema Uno
 Sportitalia 24 (720p) [Geo-blocked]
 Sportitalia Motori (720p) [Geo-blocked]
 Sportitalia Solocalcio (1080p)
+Storie Criminali
 Super J TV Teramo (720p)
 Super TV Oristano (720p) [Not 24/7]
+Super! iCarly
 Super! Pop
+Super! SpongeBob (720p)
 SuperTennis (1080p)
 T9 (288p)
 Teatro TV (720p)
-Teenage Mutant Ninja Turtles (720p)
 Tele Pegaso Catania (404p) [Not 24/7]
 Tele Quattro (720p)
 Tele Radio Sciacca (240p) [Not 24/7]
@@ -361,10 +360,8 @@ Televallo (576p)
 Top Crime (1080p) [Geo-blocked]
 Trentino TV (720p) [Not 24/7]
 TSN TeleSondrio News (480p) [Not 24/7]
-TV7 Benevento (288p) [Not 24/7]
 TV7 Triveneta (562p)
 TV Sei (576p) [Not 24/7]
-TV Yes Italia (720p)
 TVL (720p) [Not 24/7]
 TVRS (576p) [Not 24/7]
 Twentyseven HD (1080p) [Geo-blocked]
